@@ -378,7 +378,8 @@
 }
 
 .company1:hover {
-    box-shadow: 0 0 20px 8px rgba(255, 166, 0, 0.342);
+    box-shadow: 0 0 20px 8px rgba(255, 166, 0, 0.642);
+    transform: scale(1.1);
 }
 
 .company2 {
@@ -389,7 +390,8 @@
 }
 
 .company2:hover {
-    box-shadow: 0 0 20px 8px rgba(38, 188, 247, 0.356);
+    box-shadow: 0 0 20px 8px rgba(38, 188, 247, 0.656);
+    transform: scale(1.1);
 }
 
 .company3 {
@@ -401,6 +403,7 @@
 
 .company3:hover {
     box-shadow: 0 0 20px 8px rgba(248, 0, 0, 0.664);
+    transform: scale(1.1);
 }
 
 .last-index {

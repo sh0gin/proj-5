@@ -44,7 +44,12 @@ input {
 
 input:hover {
     padding-left: 15px;
-    border-bottom: 2.5px solid var(--grey-color)
+    border-bottom: 2.5px solid var(--grey-color);
+    cursor: pointer;
+}
+
+label:hover {
+    cursor: pointer;
 }
 
 input:focus {
