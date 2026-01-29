@@ -7,7 +7,7 @@
     <title>Главная</title>
     <link rel="stylesheet" href="access/css/base.css">
     <link rel="stylesheet" href="access/css/index.css">
-    <link rel="stylesheet" href="access/css/login.css">
+    <link rel="stylesheet" href="access/css/admin.css">
 </head>
 
 <body>
@@ -16,13 +16,13 @@
             <div class="b-img logo"></div>
             <ul class="content-header">
                 <li class="h-elem">
-                    <a href="index.html#search" class="width-100 link-header active">
+                    <a href="index.html#search" class="width-100 link-header">
                         Поиск
                     </a>
                 </li>
                 <li class="h-elem">
                     <a href="login.html" class="width-100 link-header">
-                        Авторизация
+                        Войти
                     </a>
                 </li>
                 <li class="h-elem">
@@ -32,7 +32,17 @@
                 </li>
                 <li class="h-elem">
                     <a href="catalog.html" class="width-100 link-header">
-                        Каталог игр
+                        Каталог курсов
+                    </a>
+                </li>
+                <li class="h-elem">
+                    <a href="admin.html" class="width-100 link-header active">
+                        Административная панель
+                    </a>
+                </li>
+                <li class="h-elem">
+                    <a href="profile.html" class="width-100 link-header">
+                        Личный кабинет
                     </a>
                 </li>
             </ul>
@@ -40,10 +50,37 @@
         </div>
     </header>
     <main>
-        <section class="width-100 second-main d-flex px59 col">
-            <h2 class="title-one gradient pb75"></h2>
+        <section class="width-100 d-flex px59 col">
+            <h2 class="title-one gradient pb75">Административная панель</h2>
             <div class="container jac d-flex col g25">
-                
+                <form action="#" class="d-flex col jac form">
+                    <label class="d-flex col width-100">
+                        Название курса
+                        <input type="email" class="input-elem width-100" placeholder="Название курса">
+                    </label>
+                    <label class="d-flex col width-100">
+                        Категория
+                        <input type="text" class="input-elem width-100" placeholder="Категория">
+                    </label>
+                    <label class="d-flex col width-100">
+                        Автор (ФИО или организация)
+                        <input type="text" class="input-elem width-100" placeholder="Автор">
+                    </label>
+                    <label class="d-flex col width-100">
+                        Описание курса
+                        <input type="text" class="input-elem width-100 py15" placeholder="Описание курса">
+                    </label>
+                    <label class="d-flex col width-100">
+                        Количество уроков
+                        <input type="password" class="input-elem width-100" placeholder="Количество уроков">
+                    </label>
+                    <label class="d-flex col width-100 label-file">
+                        Изображение обложки
+                        <input type="file" class="input-elem width-100 file-input">
+                    </label>
+
+                    <button type="submit" class="general-button admin-button">Добавить курс</button>
+                </form>
             </div>
         </section>
     </main>
@@ -76,13 +113,13 @@
                 <li class="two-rem">Навигация по сайту</li>
 
                 <li>
-                    <a href="index.hmtl">Главная</a>
+                    <a href="index.html">Главная</a>
                 </li>
                 <li>
                     <a href="register.html">Регистрация</a>
                 </li>
                 <li>
-                    <a href="login.html">Авторизация</a>
+                    <a href="login.html">Войти</a>
                 </li>
                 <li>
                     <a href="profile.html">Личный кабинет</a>

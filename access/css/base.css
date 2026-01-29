@@ -6,7 +6,7 @@
 
 :root {
     --darkblue-color: #1d62c9;
-    --blue-color: #4a8ff8;
+    --blue-color: #2070e9;
     --lightblue-color: #acceff;
     --black-color: rgb(15, 15, 15);
     --lightblack-color: rgb(37, 37, 37);
@@ -29,6 +29,11 @@
     font-size: var(--generalFontSize);
     color: var(--generalFontColor);
     font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.width-90 {
+    width: 90%;
+    margin-inline: auto;
 }
 
 input {
@@ -222,7 +227,12 @@ footer {
 
 a {
     text-decoration: none;
-    color: var(--generalFontColor)
+    color: var(--generalFontColor);
+    transition: .2s;
+}
+
+.elem-footer a:hover {
+    color: rgb(185, 185, 185);
 }
 
 ul {
