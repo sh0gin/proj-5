@@ -1,3 +1,31 @@
+header .navbar-dark {
+    background: linear-gradient(-45deg, #6e48aa, #9d50bb, #4776E6, #8E54E9);
+    background-size: 400% 400%;
+    animation: gradientWave 8s ease infinite;
+    font-family: Andale Mono, monospace;
+
+}
+
+footer {
+    background: linear-gradient(-45deg, #6e48aa, #9d50bb, #4776E6, #8E54E9);
+    background-size: 400% 400%;
+    animation: gradientWave 8s ease infinite;
+    font-family: Andale Mono, monospace;
+}
+
+@keyframes gradientWave {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
 /* HEADER START */
 
 .logo {
@@ -34,7 +62,7 @@
     height: var(--height-header);
     border-bottom: 1px solid var(--grey-color);
     backdrop-filter: blur(50px);
-    z-index: 10;
+    z-index: 99;
     position: sticky;
     top: 0;
 }
